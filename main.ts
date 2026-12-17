@@ -20,7 +20,7 @@ const cleaned = [...firstById.values()].sort(
   (a, b) => (a.id > b.id) - (a.id < b.id),
 );
 
-process.stdout.write(JSON.stringify(cleaned));
+process.stdout.write(JSON.stringify(cleaned) + "\n");
 `;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
