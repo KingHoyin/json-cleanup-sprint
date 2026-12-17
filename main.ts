@@ -16,7 +16,9 @@ for (const record of records) {
   }
 }
 
-const cleaned = [...firstById.values()].sort(
+ // Compare ids directly instead of subtracting, so large safe-integer
+  // ids cannot overflow into a wrong order.
+  const cleaned = [...firstById.values()].sort(
   (a, b) => (a.id > b.id) - (a.id < b.id),
 );
 
